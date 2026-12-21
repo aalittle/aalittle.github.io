@@ -47,10 +47,11 @@ This is Andrew Little's personal website hosted on GitHub Pages. It serves two p
 
 ### Projects
 Current order (most prominent first):
-1. Wealth+ 2 (App Store link)
-2. WealthPlus Net Worth (App Store link)
-3. Leave Out Violence App (no link, description only)
-4. FineGrind (no link, description only)
+1. Redoubt (links to /redoubt/, a standalone page with no Jekyll front matter)
+2. Wealth+ 2 (App Store link)
+3. WealthPlus Net Worth (App Store link)
+4. Leave Out Violence App (no link, description only)
+5. FineGrind (no link, description only)
 
 ## Protected Files - DO NOT MODIFY
 
