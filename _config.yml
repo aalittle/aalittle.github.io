@@ -3,6 +3,9 @@ description: VP of Engineering building intelligent mobile platforms. Writing ab
 url: "https://aalittle.com"
 baseurl: ""
 
+# Google Analytics 4 measurement ID (G-XXXXXXXXXX). Leave empty to turn tracking off.
+google_analytics: "G-WRJKNP323S"
+
 # Author info
 author:
   name: Andrew Little
