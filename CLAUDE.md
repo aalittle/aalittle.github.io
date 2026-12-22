@@ -4,7 +4,7 @@
 
 This is Andrew Little's personal website hosted on GitHub Pages. It serves two purposes:
 
-1. **Personal/Professional Site** - A Jekyll-based site showcasing Andrew's role as VP of Engineering at Salesforce, his writing on engineering leadership, and side projects.
+1. **Personal/Professional Site** - A Jekyll-based site showcasing Andrew's role as Principal Architect at Salesforce, his writing on engineering leadership, and side projects.
 
 2. **App Legal Pages** - Hosts EULA and Privacy Policy pages for published iOS apps (Wealth+, WealthPlus Net Worth).
 
@@ -35,7 +35,7 @@ This is Andrew Little's personal website hosted on GitHub Pages. It serves two p
 ## Content Guidelines
 
 ### About Section
-- Andrew leads Field Service Mobile at Salesforce
+- Andrew is a Principal Architect at Salesforce, working on Field Service Mobile
 - Global team of 70+ engineers
 - Industries served: manufacturing, energy, telecom, healthcare
 - Focus areas: reliability, AI-guided workflows, developer velocity
